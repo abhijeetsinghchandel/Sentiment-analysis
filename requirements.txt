@@ -1,0 +1,6 @@
+streamlit
+joblib # Or tensorflow, torch, etc.
+numpy
+Pillow
+opencv-python-headless
+#Add any other libraries your specific model uses
